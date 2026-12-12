@@ -1,0 +1,9 @@
+,,real_return_brl_pct,real_return_brl_pct,nominal_return_brl_pct,nominal_return_brl_pct,real_return_usd_pct,real_return_usd_pct,nominal_return_usd_pct,nominal_return_usd_pct,max_drawdown_brl_pct,max_drawdown_brl_pct,trades_count,trades_count,total_fees_brl,total_fees_brl,wall_clock_sec,wall_clock_sec,steps_per_sec,steps_per_sec,best_step,best_step
+,,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+algo,checkpoint,,,,,,,,,,,,,,,,,,,,
+A2C,best,1.727,13.328,32.153,17.314,9.35,14.326,33.928,17.546,-21.209,11.829,97.0,0.0,10.0,0.0,143.866,0.31,695.094,1.495,34003.2,35953.136
+A2C,last,0.171,24.42,30.132,31.724,7.678,26.25,31.88,32.15,-5.319,11.84,58.2,53.129,6.0,5.477,143.866,0.31,695.094,1.495,34003.2,35953.136
+DoubleDQN,best,2.287,13.848,32.881,17.989,9.952,14.885,34.665,18.231,-19.671,4.549,370.2,321.326,152.979,180.451,285.891,2.617,349.807,3.174,52000.0,39465.175
+DoubleDQN,last,-2.197,14.163,27.056,18.399,5.132,15.224,28.762,18.646,-12.167,6.89,464.2,299.362,220.568,134.525,285.891,2.617,349.807,3.174,52000.0,39465.175
+REINFORCE,best,-2.031,17.442,27.271,22.659,5.31,18.749,28.98,22.964,-15.909,14.501,77.6,43.38,8.0,4.472,134.948,0.463,741.031,2.538,30088.8,21264.231
+REINFORCE,last,3.929,21.191,35.014,27.529,11.717,22.779,36.827,27.898,-10.619,14.497,77.6,43.38,8.0,4.472,134.948,0.463,741.031,2.538,30088.8,21264.231
