@@ -47,6 +47,8 @@ def calcular_medias(dados: pd.DataFrame, codigo: str) -> tuple[pd.DataFrame, str
     intervalo = datas.to_series().diff().median()
     if codigo.upper() == "IPCA" or pd.Timedelta(days=27) <= intervalo <= pd.Timedelta(days=32):
         meses = dados.index.to_period("M")
+        if meses.has_duplicates:
+            raise ValueError("Mais de uma observação no mesmo mês.")
         dados = dados.set_axis(meses)
         if meses.has_duplicates:
             grupos = dados.groupby(level=0)

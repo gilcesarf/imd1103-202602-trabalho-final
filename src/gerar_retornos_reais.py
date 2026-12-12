@@ -46,7 +46,8 @@ def main() -> None:
 
     deflatores = pd.DataFrame({"brl": ipca_indice, "usd": cpi}, index=meses)
     ativos_brl = pd.DataFrame({
-        "petr4": mensal(ler_serie("PETR4.SA", "Adj Close")),
+        # "petr4": mensal(ler_serie("PETR4.SA", "Adj Close")),
+        "bvsp": mensal(ler_serie("^BVSP", "Adj Close")),
         "cdi_bruto": cdi_indice,
         "caixa_brl": 1.0,
         "caixa_usd": cambio,
