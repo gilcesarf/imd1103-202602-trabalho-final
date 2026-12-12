@@ -5,3 +5,4 @@ ipykernel
 numpy
 gymnasium
 torch
+tqdm
